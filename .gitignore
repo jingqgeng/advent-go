@@ -1,0 +1,14 @@
+# Ignore everything with no extension (Go binaries)...
+*
+!*.*
+
+# ...but keep directories and extensionless files we want
+!*/
+!go.mod
+!go.sum
+!.gitignore
+!Makefile
+!LICENSE
+
+# Don't publish Advent of Code puzzle inputs
+input*.txt
